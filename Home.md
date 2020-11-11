@@ -18,9 +18,20 @@ Welcome to the Weather-Forecasting-using-ARIMA wiki!
 * Data Analysis for dewpoint forecasting
 * Time series Prediction for dewpoint forecasting
 
+### Week 4 (November 5, 2020-November 11, 2020)
+* Modification in data preprocessing for temperature forecasting using ARIMA
+* Modification in data preprocessing for dewpoint forecasting using Auto ARIMA
+
 ## Summary
 
 ### List of files added:
-* temperature_arima_forecasting.pynb
-* dewpoint_arima_forecasting.ipynb
+#### Dataset 
+* testset.csv (Delhi's weather data from 2000-2017)
+* delhi_temperature.csv (Delhi's temperature data from testset.csv)
+* delhi_dewpoint.csv (Delhi's dewpoint data from testset.csv)
 
+#### Python Codes
+* temperature_arima_forecasting.ipynb (ARIMA model for temperature forecasting)
+* dewpoint_arima_forecasting.ipynb (Auto ARIMA model for dewpoint forecasting)
+* temperature_arima_forecasting_modified.ipynb (ARIMA model for temperature forecasting with Data Preprocessing modification)
+* dewpoint_arima_forecasting_modified.ipynb (Auto ARIMA model for dewpoint forecasting with Data Preprocessing modification)
