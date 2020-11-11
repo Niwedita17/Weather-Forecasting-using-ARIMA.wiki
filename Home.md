@@ -18,7 +18,7 @@ Welcome to the Weather-Forecasting-using-ARIMA wiki!
 * Data Analysis for dewpoint forecasting
 * Time series Prediction for dewpoint forecasting
 
-### Week 4 (November 5, 2020-November 11, 2020)
+### Week 4 (November 5-November 11, 2020)
 * Modification in data preprocessing for temperature forecasting using ARIMA
 * Modification in data preprocessing for dewpoint forecasting using Auto ARIMA
 
