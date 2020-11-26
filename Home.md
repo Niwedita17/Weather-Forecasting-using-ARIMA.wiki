@@ -22,7 +22,13 @@ Welcome to the Weather-Forecasting-using-ARIMA wiki!
 * Modification in data preprocessing for temperature forecasting using ARIMA
 * Modification in data preprocessing for dewpoint forecasting using Auto ARIMA
 
+### Week 5 (November 12-15, 2020)
+* Project report
+
 ## Summary
+We have implemented the ARIMA model of weather forecasting on New Delhi's weather dataset. The ARIMA model is applied on New Delhi's temperature data as the data is stationary. Auto ARIMA model is applied on New Delhi's dewpoint data as the data is non-stationary. The implementation uses Forward Fill method in the data cleaning process to fill missing values. We proposed a modification in the data cleaning process- to fill missing values using the mean of the observations. ARIMA and Auto ARIMA are then applied on the modified temperature and dewpoint data. Mean Squared Error(MSE) is used to evaluate the model's performance for a certain data cleaning method. 
+
+We observe that for Stationary data, Forward fill Data Cleaning in ARIMA forecasting is a better approach than Mean of the Observations to fill missing values. For Non-stationary data, Mean of the Observations Data Cleaning process in Auto ARIMA forecasting is a better approach than Forward fill to fill missing values.
 
 ### List of files added:
 #### Dataset 
